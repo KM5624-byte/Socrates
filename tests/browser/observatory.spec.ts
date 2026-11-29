@@ -84,3 +84,59 @@ test("publishes release metadata and retains pinned BLS exports", async ({ reque
   expect(historical.ok()).toBeTruthy();
   expect((await historical.text()).trim().split(/\r?\n/)).toHaveLength(3);
 });
+
+test("retains timeline filters while inspecting and comparing policy evidence", async ({ page }) => {
+  await page.goto("/regulations");
+  await page.getByLabel("Milestone").selectOption("Enforcement began");
+  await page.getByLabel("On or after").fill("2023-01-01");
+  await page.getByRole("button", {name:"Show timeline"}).click();
+  const event = page.getByRole("link", {name:"Enforcement began"});
+  await expect(event).toBeVisible();
+  await event.click();
+  await expect(page).toHaveURL(/event=ll144-enforcement/);
+  await expect(page.getByRole("link", {name:"Open primary source"})).toHaveAttribute("href", /nyc\.gov/);
+  await page.getByRole("link", {name:"Compare this policy with labor-market outcomes"}).click();
+  await expect(page).toHaveURL(/\/impact\?.*event=ll144-enforcement/);
+  await expect(page.getByText("Insufficient evidence for causal identification")).toBeVisible();
+  await expect(page.getByRole("link", {name:"Run the NYC coverage check"})).toBeVisible();
+});
+
+test("opens and dismisses the mobile navigation with keyboard focus", async ({ page }) => {
+  await page.setViewportSize({width:375,height:850});
+  await page.goto("/");
+  const open = page.getByRole("button",{name:"Open navigation"});
+  await open.focus();
+  await page.keyboard.press("Enter");
+  const drawer = page.getByRole("dialog", {name:"Workspace navigation"});
+  await expect(drawer).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(drawer).not.toBeVisible();
+  await expect(open).toBeFocused();
+  await open.click();
+  await drawer.getByRole("link",{name:"AI Hiring Transparency"}).click();
+  await expect(page.getByRole("heading",{name:"Disclosure corpus coverage"})).toBeVisible();
+});
+
+test("persists dark theme and passes the policy workspace accessibility scan", async ({ page }) => {
+  await page.setViewportSize({width:1440,height:950});
+  await page.goto("/regulations");
+  await page.getByRole("button",{name:"Use dark theme"}).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme","dark");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme","dark");
+  const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a","wcag2aa","wcag21aa","wcag22aa"]).analyze();
+  expect(violations.map(({id, nodes}) => ({id, targets:nodes.map(node => node.target)}))).toEqual([]);
+});
+
+test("searches the registry and exports a chart", async ({ page }) => {
+  await page.goto("/");
+  await page.getByLabel("Search datasets", {exact:true}).fill("LNS14000000");
+  await page.getByRole("button", {name:"Submit dataset search"}).click();
+  await expect(page.getByText("1 source · Page 1 of 1")).toBeVisible();
+  await page.getByText("Dataset details", {exact:true}).click();
+  await page.getByRole("link",{name:"Open labor series"}).click();
+  await expect(page.locator(".chart svg").first()).toBeVisible();
+  const download = page.waitForEvent("download");
+  await page.getByRole("button", {name:"Export chart SVG"}).click();
+  expect((await download).suggestedFilename()).toMatch(/^LNS14000000-.+\.svg$/);
+});

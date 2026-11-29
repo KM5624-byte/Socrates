@@ -16,11 +16,11 @@ export default function GlobalPanel({ selection, indicator }: { selection: strin
         {release.series.slice(1).map((series) => <option key={series.code} value={series.code}>{series.name}</option>)}
       </select></label><button className="button" type="submit">Compare</button>
     </form>
-    <div className="scroll">
-      <table><caption>{release.label}</caption><thead><tr><th scope="col">Year</th><th scope="col">{usa.name}</th><th scope="col">{peer.name}</th></tr></thead>
+    <div className="scroll" role="region" tabIndex={0} aria-label="Annual comparison table">
+      <table><caption>{release.label}</caption><thead><tr><th scope="col">Year</th><th scope="col" className="numeric">{usa.name}</th><th scope="col" className="numeric">{peer.name}</th></tr></thead>
         <tbody>{[...usa.values].reverse().map((row) => <tr key={row.year}>
-          <th scope="row">{row.year}</th><td>{row.value === null ? "Unavailable" : `${row.value}%`}</td>
-          <td>{peer.values.find((item) => item.year === row.year)?.value != null
+          <th scope="row">{row.year}</th><td className="numeric">{row.value === null ? "Unavailable" : `${row.value}%`}</td>
+          <td className="numeric">{peer.values.find((item) => item.year === row.year)?.value != null
             ? `${peer.values.find((item) => item.year === row.year)?.value}%` : "Unavailable"}</td>
         </tr>)}</tbody></table>
     </div>

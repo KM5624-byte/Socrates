@@ -1,4 +1,5 @@
 import { FlaskConical, ArrowDownToLine } from "lucide-react";
+import { FindingStatus } from "../components/evidence";
 import { runResearch, specification } from "./research";
 
 export default async function ResearchPanel({ query }: { query: Record<string, string | string[] | undefined> }) {
@@ -24,7 +25,8 @@ export default async function ResearchPanel({ query }: { query: Record<string, s
       <div className="panel-top"><h2 id="results-title">Results</h2>{download && <a className="button" href={`/api/research?${download}`}><ArrowDownToLine size={16} /> Download run</a>}</div>
       {output ? <>
         <p className="subtitle">{output.geography} · {output.unit} · <a href={output.source}>Publisher data</a></p>
-        <dl className="metric-grid">{output.metrics.map((item) => <div key={item.label}><dt>{item.label}</dt><dd>{item.value.toLocaleString("en-US", { maximumFractionDigits: 3 })}</dd></div>)}</dl>
+        <p className="result-count"><FindingStatus qualified={output.inference === "identification_unsupported"}>{output.inference === "identification_unsupported" ? "Insufficient evidence for causal identification" : output.inference === "deterministic" ? "Deterministic calculation" : "Descriptive estimate"}</FindingStatus></p>
+        <div className="scroll"><table><caption className="sr-only">Research results</caption><thead><tr><th scope="col">Measure</th><th scope="col" className="numeric">Value</th></tr></thead><tbody>{output.metrics.map((item) => <tr key={item.label}><th scope="row">{item.label}</th><td className="numeric">{item.value.toLocaleString("en-US", { maximumFractionDigits: 3 })}</td></tr>)}</tbody></table></div>
         <h3>Diagnostics</h3><ul className="diagnostics">{output.diagnostics.map((item) => <li key={item}>{item}</li>)}</ul>
         {output.policySource && <p><a href={output.policySource}>NYC enforcement source</a></p>}
         <p className="small">Run fingerprint <code title={output.runId}>{output.runId.slice(0, 12)}</code> · Release <code title={output.input.version}>{output.input.version.slice(0, 12)}</code></p>

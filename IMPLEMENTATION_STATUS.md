@@ -48,3 +48,5 @@ The Vercel read-only fallback serves the pinned pilot without Cloud Run when no 
 - Hosted notebook execution, the PostgreSQL job layer, authorization and durable object storage are outstanding. Public requests cannot submit arbitrary code or start Jupyter kernels.
 
 Recurring deterministic refresh is configured for three BLS series and three World Bank indicators. The schedule polls publishers every four hours and only publishes validated changes. The UI checks for new releases once per minute while visible. Other registered sources and curated legal milestones have no automated connector in this release.
+
+The institutional AILEO interface includes a grouped shell, themes, a policy timeline and impact workspace, source inspection, improved data exports and catalog controls. The hiring and publications routes communicate present source coverage and link existing evidence. See [design QA](docs/DESIGN_QA.md).

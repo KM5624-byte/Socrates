@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import Workspace, { sections, type Search } from "../workspace";
+import Workspace from "../workspace";
+import { sections, type Search } from "../sections";
 
 export default async function SectionPage({ params, searchParams }: {
   params: Promise<{ section: string }>;
