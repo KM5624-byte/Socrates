@@ -1,0 +1,14 @@
+{
+  "source_id": "jolts",
+  "version": "842b0cfa3a0f9d3c942515a2f80c955e3e9da13e515b1802add8e9032470ea4c",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/JTS000000000000000JOL?startyear=2022&endyear=2026",
+  "retrieved_at": "2026-12-01T18:08:30.318902+00:00",
+  "source_checksum": "ffaa49d3ab1d4a67c041b30e7b31819454ef1c5123c2f78955945ca84682307a",
+  "silver_checksum": "1a235f13397a19ef8c05191c0237745e4142ed81ad7e204f46e57e1eab94dd44",
+  "gold_checksum": "1770eca920df59794d835dee24cc925062d48c664860406246e23a001731c81f",
+  "transformation": "bls-monthly-v1",
+  "first_month": "2022-01",
+  "last_month": "2026-10",
+  "rows": 58,
+  "missing": 0
+}

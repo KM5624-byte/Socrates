@@ -61,22 +61,22 @@
       "publisher": "U.S. Bureau of Labor Statistics",
       "canonical_url": "https://data.bls.gov/timeseries/JTS000000000000000JOL",
       "dataset_name": "Job openings",
-      "dataset_version": "4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a",
+      "dataset_version": "842b0cfa3a0f9d3c942515a2f80c955e3e9da13e515b1802add8e9032470ea4c",
       "license": "Public domain (BLS-produced aggregate statistics)",
       "access_method": "BLS Public Data API v2 GET",
       "authentication_required": false,
       "retrieval_status": "Validated",
-      "last_successful_sync": "2026-11-19T07:50:44.474291Z",
-      "last_checked_at": "2026-11-19T07:50:44.474291Z",
+      "last_successful_sync": "2026-12-01T18:08:30.318902Z",
+      "last_checked_at": "2026-12-01T18:08:30.318902Z",
       "next_scheduled_sync": null,
       "geographic_coverage": "United States",
-      "temporal_coverage": "2022-01 to 2026-09",
+      "temporal_coverage": "2022-01 to 2026-10",
       "original_schema": "BLS v2 Results.series[].data[]",
       "normalization_schema": "monthly-observation-v1",
       "attribution": "U.S. Bureau of Labor Statistics",
       "known_limitations": "Establishment survey estimate of openings. Openings and hires are distinct measures.",
-      "source_checksum": "a733a958bbd4056615925909fe034b346c0d0808d965678c031fdb8a82e13008",
-      "lineage_reference": "/api/v1/datasets/jolts/releases/4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a",
+      "source_checksum": "ffaa49d3ab1d4a67c041b30e7b31819454ef1c5123c2f78955945ca84682307a",
+      "lineage_reference": "/api/v1/datasets/jolts/releases/842b0cfa3a0f9d3c942515a2f80c955e3e9da13e515b1802add8e9032470ea4c",
       "series_id": "JTS000000000000000JOL",
       "unit": "thousands",
       "adjustment": "Seasonally adjusted",
@@ -1088,6 +1088,341 @@
       }
     },
     "jolts": {
+      "4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a": {
+        "inference": "published_estimate",
+        "source": {
+          "source_id": "jolts",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "canonical_url": "https://data.bls.gov/timeseries/JTS000000000000000JOL",
+          "dataset_name": "Job openings",
+          "dataset_version": "4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a",
+          "license": "Public domain (BLS-produced aggregate statistics)",
+          "access_method": "BLS Public Data API v2 GET",
+          "authentication_required": false,
+          "retrieval_status": "Validated",
+          "last_successful_sync": "2026-11-19T07:50:44.474291Z",
+          "last_checked_at": "2026-11-19T07:50:44.474291Z",
+          "next_scheduled_sync": null,
+          "geographic_coverage": "United States",
+          "temporal_coverage": "2022-01 to 2026-09",
+          "original_schema": "BLS v2 Results.series[].data[]",
+          "normalization_schema": "monthly-observation-v1",
+          "attribution": "U.S. Bureau of Labor Statistics",
+          "known_limitations": "Establishment survey estimate of openings. Openings and hires are distinct measures.",
+          "source_checksum": "a733a958bbd4056615925909fe034b346c0d0808d965678c031fdb8a82e13008",
+          "lineage_reference": "/api/v1/datasets/jolts/releases/4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a",
+          "series_id": "JTS000000000000000JOL",
+          "unit": "thousands",
+          "adjustment": "Seasonally adjusted",
+          "program": "JOLTS",
+          "methodology_url": "https://www.bls.gov/jlt/",
+          "license_url": "https://www.bls.gov/bls/linksite.htm"
+        },
+        "release": {
+          "source_id": "jolts",
+          "version": "4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a",
+          "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/JTS000000000000000JOL?startyear=2022&endyear=2026",
+          "retrieved_at": "2026-11-19T07:50:44.474291Z",
+          "source_checksum": "a733a958bbd4056615925909fe034b346c0d0808d965678c031fdb8a82e13008",
+          "silver_checksum": "aa27d7b65932680a6b970005b5a2877b447822c5b6eab13f627e1268345e4c41",
+          "gold_checksum": "cd7ac8674f114c139075043df69a9039cae31aa79c2d6ee987c7a5253b908e75",
+          "transformation": "bls-monthly-v1",
+          "first_month": "2022-01",
+          "last_month": "2026-09",
+          "rows": 57,
+          "missing": 0,
+          "artifact": "series.parquet"
+        },
+        "observations": [
+          {
+            "month": "2022-01",
+            "value": 11210.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-02",
+            "value": 11698.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-03",
+            "value": 12301.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-04",
+            "value": 11861.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-05",
+            "value": 11535.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-06",
+            "value": 11283.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-07",
+            "value": 11576.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-08",
+            "value": 10092.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-09",
+            "value": 10800.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-10",
+            "value": 10447.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-11",
+            "value": 10632.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-12",
+            "value": 10902.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-01",
+            "value": 10318.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-02",
+            "value": 9857.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-03",
+            "value": 9655.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-04",
+            "value": 9966.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-05",
+            "value": 9368.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-06",
+            "value": 9180.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-07",
+            "value": 8657.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-08",
+            "value": 9254.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-09",
+            "value": 9259.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-10",
+            "value": 8580.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-11",
+            "value": 8602.0,
+            "footnotes": []
+          },
+          {
+            "month": "2023-12",
+            "value": 8520.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-01",
+            "value": 8378.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-02",
+            "value": 8440.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-03",
+            "value": 8206.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-04",
+            "value": 7529.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-05",
+            "value": 7782.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-06",
+            "value": 7416.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-07",
+            "value": 7426.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-08",
+            "value": 7520.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-09",
+            "value": 6943.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-10",
+            "value": 7379.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-11",
+            "value": 7566.0,
+            "footnotes": []
+          },
+          {
+            "month": "2024-12",
+            "value": 7295.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-01",
+            "value": 7431.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-02",
+            "value": 7242.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-03",
+            "value": 6952.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-04",
+            "value": 7098.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-05",
+            "value": 7310.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-06",
+            "value": 7204.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-07",
+            "value": 7089.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-08",
+            "value": 6919.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-09",
+            "value": 7169.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-10",
+            "value": 7170.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-11",
+            "value": 6846.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-12",
+            "value": 6550.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-01",
+            "value": 7240.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-02",
+            "value": 6922.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-03",
+            "value": 6887.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-04",
+            "value": 7585.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-05",
+            "value": 7537.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-06",
+            "value": 7182.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-07",
+            "value": 7335.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-08",
+            "value": 7190.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-09",
+            "value": 7523.0,
+            "footnotes": [
+              "preliminary"
+            ]
+          }
+        ]
+      },
       "b4dbf876f01d7577ca8e3498e6c23c9ac51c07aa9ce9e4cefd8178ffa731665d": {
         "inference": "published_estimate",
         "source": {
@@ -2005,22 +2340,22 @@
         "publisher": "U.S. Bureau of Labor Statistics",
         "canonical_url": "https://data.bls.gov/timeseries/JTS000000000000000JOL",
         "dataset_name": "Job openings",
-        "dataset_version": "4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a",
+        "dataset_version": "842b0cfa3a0f9d3c942515a2f80c955e3e9da13e515b1802add8e9032470ea4c",
         "license": "Public domain (BLS-produced aggregate statistics)",
         "access_method": "BLS Public Data API v2 GET",
         "authentication_required": false,
         "retrieval_status": "Validated",
-        "last_successful_sync": "2026-11-19T07:50:44.474291Z",
-        "last_checked_at": "2026-11-19T07:50:44.474291Z",
+        "last_successful_sync": "2026-12-01T18:08:30.318902Z",
+        "last_checked_at": "2026-12-01T18:08:30.318902Z",
         "next_scheduled_sync": null,
         "geographic_coverage": "United States",
-        "temporal_coverage": "2022-01 to 2026-09",
+        "temporal_coverage": "2022-01 to 2026-10",
         "original_schema": "BLS v2 Results.series[].data[]",
         "normalization_schema": "monthly-observation-v1",
         "attribution": "U.S. Bureau of Labor Statistics",
         "known_limitations": "Establishment survey estimate of openings. Openings and hires are distinct measures.",
-        "source_checksum": "a733a958bbd4056615925909fe034b346c0d0808d965678c031fdb8a82e13008",
-        "lineage_reference": "/api/v1/datasets/jolts/releases/4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a",
+        "source_checksum": "ffaa49d3ab1d4a67c041b30e7b31819454ef1c5123c2f78955945ca84682307a",
+        "lineage_reference": "/api/v1/datasets/jolts/releases/842b0cfa3a0f9d3c942515a2f80c955e3e9da13e515b1802add8e9032470ea4c",
         "series_id": "JTS000000000000000JOL",
         "unit": "thousands",
         "adjustment": "Seasonally adjusted",
@@ -2030,16 +2365,16 @@
       },
       "release": {
         "source_id": "jolts",
-        "version": "4d48e20a9d58fc473bade764a7909538e03a94355e9263a54c9992a831ec142a",
+        "version": "842b0cfa3a0f9d3c942515a2f80c955e3e9da13e515b1802add8e9032470ea4c",
         "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/JTS000000000000000JOL?startyear=2022&endyear=2026",
-        "retrieved_at": "2026-11-19T07:50:44.474291Z",
-        "source_checksum": "a733a958bbd4056615925909fe034b346c0d0808d965678c031fdb8a82e13008",
-        "silver_checksum": "aa27d7b65932680a6b970005b5a2877b447822c5b6eab13f627e1268345e4c41",
-        "gold_checksum": "cd7ac8674f114c139075043df69a9039cae31aa79c2d6ee987c7a5253b908e75",
+        "retrieved_at": "2026-12-01T18:08:30.318902Z",
+        "source_checksum": "ffaa49d3ab1d4a67c041b30e7b31819454ef1c5123c2f78955945ca84682307a",
+        "silver_checksum": "1a235f13397a19ef8c05191c0237745e4142ed81ad7e204f46e57e1eab94dd44",
+        "gold_checksum": "1770eca920df59794d835dee24cc925062d48c664860406246e23a001731c81f",
         "transformation": "bls-monthly-v1",
         "first_month": "2022-01",
-        "last_month": "2026-09",
-        "rows": 57,
+        "last_month": "2026-10",
+        "rows": 58,
         "missing": 0,
         "artifact": "series.parquet"
       },
@@ -2326,7 +2661,12 @@
         },
         {
           "month": "2026-09",
-          "value": 7523.0,
+          "value": 7525.0,
+          "footnotes": []
+        },
+        {
+          "month": "2026-10",
+          "value": 7739.0,
           "footnotes": [
             "preliminary"
           ]
