@@ -33,22 +33,22 @@
       "publisher": "U.S. Bureau of Labor Statistics",
       "canonical_url": "https://data.bls.gov/timeseries/LAUCN360610000000003",
       "dataset_name": "Unemployment rate",
-      "dataset_version": "c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992",
+      "dataset_version": "e26f2e0221d413f0f5a3a75b980febb113d4467b251f694fc4659d02fcf6941f",
       "license": "Public domain (BLS-produced aggregate statistics)",
       "access_method": "BLS Public Data API v2 GET",
       "authentication_required": false,
       "retrieval_status": "Validated",
-      "last_successful_sync": "2026-11-19T07:50:44.368334Z",
-      "last_checked_at": "2026-11-19T07:50:44.368334Z",
+      "last_successful_sync": "2026-12-02T18:00:47.909764Z",
+      "last_checked_at": "2026-12-02T18:00:47.909764Z",
       "next_scheduled_sync": null,
       "geographic_coverage": "New York County, NY",
-      "temporal_coverage": "2022-01 to 2026-09",
+      "temporal_coverage": "2022-01 to 2026-10",
       "original_schema": "BLS v2 Results.series[].data[]",
       "normalization_schema": "monthly-observation-v1",
       "attribution": "U.S. Bureau of Labor Statistics",
       "known_limitations": "Residence-based county estimate. New York County is Manhattan, one of five NYC boroughs. Seasonal variation and revisions affect comparisons.",
-      "source_checksum": "d4a5bf7453814cf434c5c864c2002f8ec5507f30f50f82ca53591b9bd8edeeba",
-      "lineage_reference": "/api/v1/datasets/laus/releases/c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992",
+      "source_checksum": "e023cc0266a6be664b658b1fa21da8c8da01642e0c4cf6f6c483a730a1e74a9c",
+      "lineage_reference": "/api/v1/datasets/laus/releases/e26f2e0221d413f0f5a3a75b980febb113d4467b251f694fc4659d02fcf6941f",
       "series_id": "LAUCN360610000000003",
       "unit": "percent",
       "adjustment": "Not seasonally adjusted",
@@ -858,6 +858,343 @@
       }
     },
     "laus": {
+      "c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992": {
+        "inference": "published_estimate",
+        "source": {
+          "source_id": "laus",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "canonical_url": "https://data.bls.gov/timeseries/LAUCN360610000000003",
+          "dataset_name": "Unemployment rate",
+          "dataset_version": "c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992",
+          "license": "Public domain (BLS-produced aggregate statistics)",
+          "access_method": "BLS Public Data API v2 GET",
+          "authentication_required": false,
+          "retrieval_status": "Validated",
+          "last_successful_sync": "2026-11-19T07:50:44.368334Z",
+          "last_checked_at": "2026-11-19T07:50:44.368334Z",
+          "next_scheduled_sync": null,
+          "geographic_coverage": "New York County, NY",
+          "temporal_coverage": "2022-01 to 2026-09",
+          "original_schema": "BLS v2 Results.series[].data[]",
+          "normalization_schema": "monthly-observation-v1",
+          "attribution": "U.S. Bureau of Labor Statistics",
+          "known_limitations": "Residence-based county estimate. New York County is Manhattan, one of five NYC boroughs. Seasonal variation and revisions affect comparisons.",
+          "source_checksum": "d4a5bf7453814cf434c5c864c2002f8ec5507f30f50f82ca53591b9bd8edeeba",
+          "lineage_reference": "/api/v1/datasets/laus/releases/c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992",
+          "series_id": "LAUCN360610000000003",
+          "unit": "percent",
+          "adjustment": "Not seasonally adjusted",
+          "program": "LAUS",
+          "methodology_url": "https://www.bls.gov/lau/",
+          "license_url": "https://www.bls.gov/bls/linksite.htm"
+        },
+        "release": {
+          "source_id": "laus",
+          "version": "c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992",
+          "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LAUCN360610000000003?startyear=2022&endyear=2026",
+          "retrieved_at": "2026-11-19T07:50:44.368334Z",
+          "source_checksum": "d4a5bf7453814cf434c5c864c2002f8ec5507f30f50f82ca53591b9bd8edeeba",
+          "silver_checksum": "f178b8c1d6d7115dbd3f6b58d919932e7a2f540f02c6ef54c4e9dea80632a0f5",
+          "gold_checksum": "c7cb4069344820823787b43b56547b237795e1b888c4c1fa404982d30122e248",
+          "transformation": "bls-monthly-v1",
+          "first_month": "2022-01",
+          "last_month": "2026-09",
+          "rows": 57,
+          "missing": 1,
+          "artifact": "series.parquet"
+        },
+        "observations": [
+          {
+            "month": "2022-01",
+            "value": 6.3,
+            "footnotes": []
+          },
+          {
+            "month": "2022-02",
+            "value": 5.7,
+            "footnotes": []
+          },
+          {
+            "month": "2022-03",
+            "value": 5.1,
+            "footnotes": []
+          },
+          {
+            "month": "2022-04",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2022-05",
+            "value": 4.5,
+            "footnotes": []
+          },
+          {
+            "month": "2022-06",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2022-07",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2022-08",
+            "value": 4.4,
+            "footnotes": []
+          },
+          {
+            "month": "2022-09",
+            "value": 3.9,
+            "footnotes": []
+          },
+          {
+            "month": "2022-10",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2022-11",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2022-12",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2023-01",
+            "value": 4.6,
+            "footnotes": []
+          },
+          {
+            "month": "2023-02",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2023-03",
+            "value": 4.4,
+            "footnotes": []
+          },
+          {
+            "month": "2023-04",
+            "value": 4.1,
+            "footnotes": []
+          },
+          {
+            "month": "2023-05",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2023-06",
+            "value": 4.6,
+            "footnotes": []
+          },
+          {
+            "month": "2023-07",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2023-08",
+            "value": 4.9,
+            "footnotes": []
+          },
+          {
+            "month": "2023-09",
+            "value": 4.5,
+            "footnotes": []
+          },
+          {
+            "month": "2023-10",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2023-11",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2023-12",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2024-01",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2024-02",
+            "value": 4.5,
+            "footnotes": []
+          },
+          {
+            "month": "2024-03",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2024-04",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2024-05",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2024-06",
+            "value": 4.8,
+            "footnotes": []
+          },
+          {
+            "month": "2024-07",
+            "value": 5.4,
+            "footnotes": []
+          },
+          {
+            "month": "2024-08",
+            "value": 5.2,
+            "footnotes": []
+          },
+          {
+            "month": "2024-09",
+            "value": 4.5,
+            "footnotes": []
+          },
+          {
+            "month": "2024-10",
+            "value": 4.6,
+            "footnotes": []
+          },
+          {
+            "month": "2024-11",
+            "value": 4.5,
+            "footnotes": []
+          },
+          {
+            "month": "2024-12",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2025-01",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2025-02",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2025-03",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2025-04",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2025-05",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2025-06",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2025-07",
+            "value": 5.3,
+            "footnotes": []
+          },
+          {
+            "month": "2025-08",
+            "value": 5.4,
+            "footnotes": []
+          },
+          {
+            "month": "2025-09",
+            "value": 5.3,
+            "footnotes": []
+          },
+          {
+            "month": "2025-10",
+            "value": null,
+            "footnotes": [
+              "Data unavailable due to the 2025 lapse in appropriations."
+            ]
+          },
+          {
+            "month": "2025-11",
+            "value": 5.1,
+            "footnotes": []
+          },
+          {
+            "month": "2025-12",
+            "value": 4.8,
+            "footnotes": []
+          },
+          {
+            "month": "2026-01",
+            "value": 5.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-02",
+            "value": 5.5,
+            "footnotes": []
+          },
+          {
+            "month": "2026-03",
+            "value": 4.5,
+            "footnotes": []
+          },
+          {
+            "month": "2026-04",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2026-05",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2026-06",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2026-07",
+            "value": 4.0,
+            "footnotes": []
+          },
+          {
+            "month": "2026-08",
+            "value": 4.7,
+            "footnotes": []
+          },
+          {
+            "month": "2026-09",
+            "value": 4.7,
+            "footnotes": [
+              "Preliminary."
+            ]
+          }
+        ]
+      },
       "8dd0f0c25c074473bfdcf926f983539a81c0d81d7947026cd18af49c03f02468": {
         "inference": "published_estimate",
         "source": {
@@ -2003,22 +2340,22 @@
         "publisher": "U.S. Bureau of Labor Statistics",
         "canonical_url": "https://data.bls.gov/timeseries/LAUCN360610000000003",
         "dataset_name": "Unemployment rate",
-        "dataset_version": "c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992",
+        "dataset_version": "e26f2e0221d413f0f5a3a75b980febb113d4467b251f694fc4659d02fcf6941f",
         "license": "Public domain (BLS-produced aggregate statistics)",
         "access_method": "BLS Public Data API v2 GET",
         "authentication_required": false,
         "retrieval_status": "Validated",
-        "last_successful_sync": "2026-11-19T07:50:44.368334Z",
-        "last_checked_at": "2026-11-19T07:50:44.368334Z",
+        "last_successful_sync": "2026-12-02T18:00:47.909764Z",
+        "last_checked_at": "2026-12-02T18:00:47.909764Z",
         "next_scheduled_sync": null,
         "geographic_coverage": "New York County, NY",
-        "temporal_coverage": "2022-01 to 2026-09",
+        "temporal_coverage": "2022-01 to 2026-10",
         "original_schema": "BLS v2 Results.series[].data[]",
         "normalization_schema": "monthly-observation-v1",
         "attribution": "U.S. Bureau of Labor Statistics",
         "known_limitations": "Residence-based county estimate. New York County is Manhattan, one of five NYC boroughs. Seasonal variation and revisions affect comparisons.",
-        "source_checksum": "d4a5bf7453814cf434c5c864c2002f8ec5507f30f50f82ca53591b9bd8edeeba",
-        "lineage_reference": "/api/v1/datasets/laus/releases/c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992",
+        "source_checksum": "e023cc0266a6be664b658b1fa21da8c8da01642e0c4cf6f6c483a730a1e74a9c",
+        "lineage_reference": "/api/v1/datasets/laus/releases/e26f2e0221d413f0f5a3a75b980febb113d4467b251f694fc4659d02fcf6941f",
         "series_id": "LAUCN360610000000003",
         "unit": "percent",
         "adjustment": "Not seasonally adjusted",
@@ -2028,16 +2365,16 @@
       },
       "release": {
         "source_id": "laus",
-        "version": "c375c3dbfe8aa60360a1f0fb91526357a9946a84b41d688f044334695d0ad992",
+        "version": "e26f2e0221d413f0f5a3a75b980febb113d4467b251f694fc4659d02fcf6941f",
         "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LAUCN360610000000003?startyear=2022&endyear=2026",
-        "retrieved_at": "2026-11-19T07:50:44.368334Z",
-        "source_checksum": "d4a5bf7453814cf434c5c864c2002f8ec5507f30f50f82ca53591b9bd8edeeba",
-        "silver_checksum": "f178b8c1d6d7115dbd3f6b58d919932e7a2f540f02c6ef54c4e9dea80632a0f5",
-        "gold_checksum": "c7cb4069344820823787b43b56547b237795e1b888c4c1fa404982d30122e248",
+        "retrieved_at": "2026-12-02T18:00:47.909764Z",
+        "source_checksum": "e023cc0266a6be664b658b1fa21da8c8da01642e0c4cf6f6c483a730a1e74a9c",
+        "silver_checksum": "818a6e719dfd3ac8af2ebb84a9e17d5f51bac8ac9df4e11426075ed70a6d9247",
+        "gold_checksum": "683fd9d52a875f289705d41d2900f2c743aa4146f7d5520a49da1668ef7ffb6b",
         "transformation": "bls-monthly-v1",
         "first_month": "2022-01",
-        "last_month": "2026-09",
-        "rows": 57,
+        "last_month": "2026-10",
+        "rows": 58,
         "missing": 1,
         "artifact": "series.parquet"
       },
@@ -2327,6 +2664,11 @@
         {
           "month": "2026-09",
           "value": 4.7,
+          "footnotes": []
+        },
+        {
+          "month": "2026-10",
+          "value": 4.5,
           "footnotes": [
             "Preliminary."
           ]
