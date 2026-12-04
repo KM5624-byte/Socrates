@@ -5,22 +5,22 @@
       "publisher": "U.S. Bureau of Labor Statistics",
       "canonical_url": "https://data.bls.gov/timeseries/LNS14000000",
       "dataset_name": "Unemployment rate",
-      "dataset_version": "994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78",
+      "dataset_version": "f83ed882f12d51d2ef2807d95dbfe92ae18cc3a67933a5ef9be4a71fb3aacd7f",
       "license": "Public domain (BLS-produced aggregate statistics)",
       "access_method": "BLS Public Data API v2 GET",
       "authentication_required": false,
       "retrieval_status": "Validated",
-      "last_successful_sync": "2026-11-19T07:50:44.256227Z",
-      "last_checked_at": "2026-11-19T07:50:44.256227Z",
+      "last_successful_sync": "2026-12-04T13:31:52.403405Z",
+      "last_checked_at": "2026-12-04T13:31:52.403405Z",
       "next_scheduled_sync": null,
       "geographic_coverage": "United States",
-      "temporal_coverage": "2022-01 to 2026-10",
+      "temporal_coverage": "2022-01 to 2026-11",
       "original_schema": "BLS v2 Results.series[].data[]",
       "normalization_schema": "monthly-observation-v1",
       "attribution": "U.S. Bureau of Labor Statistics",
       "known_limitations": "Household survey estimate. BLS can revise seasonal adjustments.",
-      "source_checksum": "d2cfec94260f4ae18a8823e25eaa56d5959ec530d62c7368813814ef6ff4a2ed",
-      "lineage_reference": "/api/v1/datasets/cps/releases/994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78",
+      "source_checksum": "bd13d6c5c7b2fd9f2a2a25f0004bb031a68c8ab3e685666041e18c09744e887c",
+      "lineage_reference": "/api/v1/datasets/cps/releases/f83ed882f12d51d2ef2807d95dbfe92ae18cc3a67933a5ef9be4a71fb3aacd7f",
       "series_id": "LNS14000000",
       "unit": "percent",
       "adjustment": "Seasonally adjusted",
@@ -628,6 +628,348 @@
   ],
   "history": {
     "cps": {
+      "994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78": {
+        "inference": "published_estimate",
+        "source": {
+          "source_id": "cps",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "canonical_url": "https://data.bls.gov/timeseries/LNS14000000",
+          "dataset_name": "Unemployment rate",
+          "dataset_version": "994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78",
+          "license": "Public domain (BLS-produced aggregate statistics)",
+          "access_method": "BLS Public Data API v2 GET",
+          "authentication_required": false,
+          "retrieval_status": "Validated",
+          "last_successful_sync": "2026-11-19T07:50:44.256227Z",
+          "last_checked_at": "2026-11-19T07:50:44.256227Z",
+          "next_scheduled_sync": null,
+          "geographic_coverage": "United States",
+          "temporal_coverage": "2022-01 to 2026-10",
+          "original_schema": "BLS v2 Results.series[].data[]",
+          "normalization_schema": "monthly-observation-v1",
+          "attribution": "U.S. Bureau of Labor Statistics",
+          "known_limitations": "Household survey estimate. BLS can revise seasonal adjustments.",
+          "source_checksum": "d2cfec94260f4ae18a8823e25eaa56d5959ec530d62c7368813814ef6ff4a2ed",
+          "lineage_reference": "/api/v1/datasets/cps/releases/994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78",
+          "series_id": "LNS14000000",
+          "unit": "percent",
+          "adjustment": "Seasonally adjusted",
+          "program": "CPS",
+          "methodology_url": "https://www.bls.gov/cps/",
+          "license_url": "https://www.bls.gov/bls/linksite.htm"
+        },
+        "release": {
+          "source_id": "cps",
+          "version": "994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78",
+          "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2022&endyear=2026",
+          "retrieved_at": "2026-11-19T07:50:44.256227Z",
+          "source_checksum": "d2cfec94260f4ae18a8823e25eaa56d5959ec530d62c7368813814ef6ff4a2ed",
+          "silver_checksum": "2494f190bbdca68d1eedb23aaf14eb81218e3aed6a0456324c1121a7e4e293e8",
+          "gold_checksum": "080dc4aa47f35abddd92cf2023f53604f00a705c85cf0fd140bd9f759ed1381e",
+          "transformation": "bls-monthly-v1",
+          "first_month": "2022-01",
+          "last_month": "2026-10",
+          "rows": 58,
+          "missing": 1,
+          "artifact": "series.parquet"
+        },
+        "observations": [
+          {
+            "month": "2022-01",
+            "value": 4.0,
+            "footnotes": []
+          },
+          {
+            "month": "2022-02",
+            "value": 3.9,
+            "footnotes": []
+          },
+          {
+            "month": "2022-03",
+            "value": 3.7,
+            "footnotes": []
+          },
+          {
+            "month": "2022-04",
+            "value": 3.7,
+            "footnotes": []
+          },
+          {
+            "month": "2022-05",
+            "value": 3.6,
+            "footnotes": []
+          },
+          {
+            "month": "2022-06",
+            "value": 3.6,
+            "footnotes": []
+          },
+          {
+            "month": "2022-07",
+            "value": 3.5,
+            "footnotes": []
+          },
+          {
+            "month": "2022-08",
+            "value": 3.6,
+            "footnotes": []
+          },
+          {
+            "month": "2022-09",
+            "value": 3.5,
+            "footnotes": []
+          },
+          {
+            "month": "2022-10",
+            "value": 3.6,
+            "footnotes": []
+          },
+          {
+            "month": "2022-11",
+            "value": 3.6,
+            "footnotes": []
+          },
+          {
+            "month": "2022-12",
+            "value": 3.5,
+            "footnotes": []
+          },
+          {
+            "month": "2023-01",
+            "value": 3.5,
+            "footnotes": []
+          },
+          {
+            "month": "2023-02",
+            "value": 3.6,
+            "footnotes": []
+          },
+          {
+            "month": "2023-03",
+            "value": 3.5,
+            "footnotes": []
+          },
+          {
+            "month": "2023-04",
+            "value": 3.4,
+            "footnotes": []
+          },
+          {
+            "month": "2023-05",
+            "value": 3.6,
+            "footnotes": []
+          },
+          {
+            "month": "2023-06",
+            "value": 3.6,
+            "footnotes": []
+          },
+          {
+            "month": "2023-07",
+            "value": 3.5,
+            "footnotes": []
+          },
+          {
+            "month": "2023-08",
+            "value": 3.7,
+            "footnotes": []
+          },
+          {
+            "month": "2023-09",
+            "value": 3.7,
+            "footnotes": []
+          },
+          {
+            "month": "2023-10",
+            "value": 3.9,
+            "footnotes": []
+          },
+          {
+            "month": "2023-11",
+            "value": 3.7,
+            "footnotes": []
+          },
+          {
+            "month": "2023-12",
+            "value": 3.8,
+            "footnotes": []
+          },
+          {
+            "month": "2024-01",
+            "value": 3.7,
+            "footnotes": []
+          },
+          {
+            "month": "2024-02",
+            "value": 3.9,
+            "footnotes": []
+          },
+          {
+            "month": "2024-03",
+            "value": 3.9,
+            "footnotes": []
+          },
+          {
+            "month": "2024-04",
+            "value": 3.9,
+            "footnotes": []
+          },
+          {
+            "month": "2024-05",
+            "value": 3.9,
+            "footnotes": []
+          },
+          {
+            "month": "2024-06",
+            "value": 4.1,
+            "footnotes": []
+          },
+          {
+            "month": "2024-07",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2024-08",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2024-09",
+            "value": 4.1,
+            "footnotes": []
+          },
+          {
+            "month": "2024-10",
+            "value": 4.1,
+            "footnotes": []
+          },
+          {
+            "month": "2024-11",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2024-12",
+            "value": 4.1,
+            "footnotes": []
+          },
+          {
+            "month": "2025-01",
+            "value": 4.0,
+            "footnotes": []
+          },
+          {
+            "month": "2025-02",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2025-03",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2025-04",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2025-05",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2025-06",
+            "value": 4.1,
+            "footnotes": []
+          },
+          {
+            "month": "2025-07",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2025-08",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2025-09",
+            "value": 4.4,
+            "footnotes": []
+          },
+          {
+            "month": "2025-10",
+            "value": null,
+            "footnotes": [
+              "Data unavailable due to the 2025 lapse in appropriations."
+            ]
+          },
+          {
+            "month": "2025-11",
+            "value": 4.5,
+            "footnotes": []
+          },
+          {
+            "month": "2025-12",
+            "value": 4.4,
+            "footnotes": []
+          },
+          {
+            "month": "2026-01",
+            "value": 4.3,
+            "footnotes": [
+              "January 2026 estimates were revised to incorporate updated population controls. For more information, see www.bls.gov/cps/documentation.htm#pop."
+            ]
+          },
+          {
+            "month": "2026-02",
+            "value": 4.4,
+            "footnotes": []
+          },
+          {
+            "month": "2026-03",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2026-04",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2026-05",
+            "value": 4.3,
+            "footnotes": []
+          },
+          {
+            "month": "2026-06",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2026-07",
+            "value": 4.1,
+            "footnotes": []
+          },
+          {
+            "month": "2026-08",
+            "value": 4.1,
+            "footnotes": []
+          },
+          {
+            "month": "2026-09",
+            "value": 4.2,
+            "footnotes": []
+          },
+          {
+            "month": "2026-10",
+            "value": 4.1,
+            "footnotes": []
+          }
+        ]
+      },
       "a58072605e4eaf36ecbb6386a14a9c1c18796fd638f8cdb2d76c8a1657a32f4a": {
         "inference": "published_estimate",
         "source": {
@@ -1998,22 +2340,22 @@
         "publisher": "U.S. Bureau of Labor Statistics",
         "canonical_url": "https://data.bls.gov/timeseries/LNS14000000",
         "dataset_name": "Unemployment rate",
-        "dataset_version": "994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78",
+        "dataset_version": "f83ed882f12d51d2ef2807d95dbfe92ae18cc3a67933a5ef9be4a71fb3aacd7f",
         "license": "Public domain (BLS-produced aggregate statistics)",
         "access_method": "BLS Public Data API v2 GET",
         "authentication_required": false,
         "retrieval_status": "Validated",
-        "last_successful_sync": "2026-11-19T07:50:44.256227Z",
-        "last_checked_at": "2026-11-19T07:50:44.256227Z",
+        "last_successful_sync": "2026-12-04T13:31:52.403405Z",
+        "last_checked_at": "2026-12-04T13:31:52.403405Z",
         "next_scheduled_sync": null,
         "geographic_coverage": "United States",
-        "temporal_coverage": "2022-01 to 2026-10",
+        "temporal_coverage": "2022-01 to 2026-11",
         "original_schema": "BLS v2 Results.series[].data[]",
         "normalization_schema": "monthly-observation-v1",
         "attribution": "U.S. Bureau of Labor Statistics",
         "known_limitations": "Household survey estimate. BLS can revise seasonal adjustments.",
-        "source_checksum": "d2cfec94260f4ae18a8823e25eaa56d5959ec530d62c7368813814ef6ff4a2ed",
-        "lineage_reference": "/api/v1/datasets/cps/releases/994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78",
+        "source_checksum": "bd13d6c5c7b2fd9f2a2a25f0004bb031a68c8ab3e685666041e18c09744e887c",
+        "lineage_reference": "/api/v1/datasets/cps/releases/f83ed882f12d51d2ef2807d95dbfe92ae18cc3a67933a5ef9be4a71fb3aacd7f",
         "series_id": "LNS14000000",
         "unit": "percent",
         "adjustment": "Seasonally adjusted",
@@ -2023,16 +2365,16 @@
       },
       "release": {
         "source_id": "cps",
-        "version": "994df200563e381d476423d3843a939833f20eea0c710f2394aa01b19c770b78",
+        "version": "f83ed882f12d51d2ef2807d95dbfe92ae18cc3a67933a5ef9be4a71fb3aacd7f",
         "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2022&endyear=2026",
-        "retrieved_at": "2026-11-19T07:50:44.256227Z",
-        "source_checksum": "d2cfec94260f4ae18a8823e25eaa56d5959ec530d62c7368813814ef6ff4a2ed",
-        "silver_checksum": "2494f190bbdca68d1eedb23aaf14eb81218e3aed6a0456324c1121a7e4e293e8",
-        "gold_checksum": "080dc4aa47f35abddd92cf2023f53604f00a705c85cf0fd140bd9f759ed1381e",
+        "retrieved_at": "2026-12-04T13:31:52.403405Z",
+        "source_checksum": "bd13d6c5c7b2fd9f2a2a25f0004bb031a68c8ab3e685666041e18c09744e887c",
+        "silver_checksum": "516c8fe766604d5a4dc1fe99a653973b579cf519868df9855237dd9b07498a5b",
+        "gold_checksum": "1911260d229d58ecc99fdda0503e1de80c1c4d27b9bb94dd14157f6f523b18e2",
         "transformation": "bls-monthly-v1",
         "first_month": "2022-01",
-        "last_month": "2026-10",
-        "rows": 58,
+        "last_month": "2026-11",
+        "rows": 59,
         "missing": 1,
         "artifact": "series.parquet"
       },
@@ -2329,6 +2671,11 @@
         {
           "month": "2026-10",
           "value": 4.1,
+          "footnotes": []
+        },
+        {
+          "month": "2026-11",
+          "value": 4.0,
           "footnotes": []
         }
       ]

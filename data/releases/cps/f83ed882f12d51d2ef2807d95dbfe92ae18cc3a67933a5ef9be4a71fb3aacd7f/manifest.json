@@ -1,0 +1,14 @@
+{
+  "source_id": "cps",
+  "version": "f83ed882f12d51d2ef2807d95dbfe92ae18cc3a67933a5ef9be4a71fb3aacd7f",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2022&endyear=2026",
+  "retrieved_at": "2026-12-04T13:31:52.403405+00:00",
+  "source_checksum": "bd13d6c5c7b2fd9f2a2a25f0004bb031a68c8ab3e685666041e18c09744e887c",
+  "silver_checksum": "516c8fe766604d5a4dc1fe99a653973b579cf519868df9855237dd9b07498a5b",
+  "gold_checksum": "1911260d229d58ecc99fdda0503e1de80c1c4d27b9bb94dd14157f6f523b18e2",
+  "transformation": "bls-monthly-v1",
+  "first_month": "2022-01",
+  "last_month": "2026-11",
+  "rows": 59,
+  "missing": 1
+}
