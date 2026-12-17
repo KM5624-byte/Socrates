@@ -1,10 +1,10 @@
 [
   {
-    "version": "8d821f3837c143a42c3e3ad4119a7456679dfa298bde9a0ce991f22dee278dd2",
+    "version": "3ea4f4e5fd596a52ffbf4f6d9a251c3a59f66633068d3ab41ed114761b2b24fb",
     "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
-    "source_url": "https://api.worldbank.org/v2/country/USA;CAN;MEX;DEU;GBR;JPN;WLD/indicator/SL.UEM.TOTL.ZS?format=json&date=2015:2025&per_page=1000",
-    "source_updated": "2026-11-11",
-    "retrieved_at": "2026-11-19T07:42:49.800936+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA;CAN;MEX;DEU;GBR;JPN;WLD/indicator/SL.UEM.TOTL.ZS?format=json&date=2015:2026&per_page=1000",
+    "source_updated": "2026-12-16",
+    "retrieved_at": "2026-12-17T05:51:18.461739+00:00",
     "indicator": "SL.UEM.TOTL.ZS",
     "label": "Unemployment rate",
     "license": "CC BY 4.0",
@@ -318,58 +318,58 @@
         "values": [
           {
             "year": 2015,
-            "value": 5.9985085966435
+            "value": 5.99830570930436
           },
           {
             "year": 2016,
-            "value": 5.97088327776689
+            "value": 5.9706258984326
           },
           {
             "year": 2017,
-            "value": 5.89802388961045
+            "value": 5.89771288263939
           },
           {
             "year": 2018,
-            "value": 5.7595415280045
+            "value": 5.75922723228692
           },
           {
             "year": 2019,
-            "value": 5.58847960382446
+            "value": 5.58820121561114
           },
           {
             "year": 2020,
-            "value": 6.58768935720693
+            "value": 6.58754697455279
           },
           {
             "year": 2021,
-            "value": 6.04556088000376
+            "value": 6.04527375465429
           },
           {
             "year": 2022,
-            "value": 5.23462796913747
+            "value": 5.23446792913104
           },
           {
             "year": 2023,
-            "value": 4.84991713588619
+            "value": 4.84983997036236
           },
           {
             "year": 2024,
-            "value": 4.80627976615483
+            "value": 4.80630170632427
           },
           {
             "year": 2025,
-            "value": 4.7913330740211
+            "value": 4.79167094555329
           }
         ]
       }
     ]
   },
   {
-    "version": "e893724419491ab415aeaa991ea5f2f764840039dc4650ac11abd6363b298955",
+    "version": "d18820a15dbed9e12953184ed97be3fd902cc29088c8bd8ed3e3095df195f4b1",
     "source": "https://data.worldbank.org/indicator/SL.TLF.CACT.ZS",
-    "source_url": "https://api.worldbank.org/v2/country/USA;CAN;MEX;DEU;GBR;JPN;WLD/indicator/SL.TLF.CACT.ZS?format=json&date=2015:2025&per_page=1000",
-    "source_updated": "2026-11-11",
-    "retrieved_at": "2026-11-19T07:42:52.709789+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA;CAN;MEX;DEU;GBR;JPN;WLD/indicator/SL.TLF.CACT.ZS?format=json&date=2015:2026&per_page=1000",
+    "source_updated": "2026-12-16",
+    "retrieved_at": "2026-12-17T05:51:18.513814+00:00",
     "indicator": "SL.TLF.CACT.ZS",
     "label": "Labor force participation rate",
     "license": "CC BY 4.0",
@@ -683,58 +683,58 @@
         "values": [
           {
             "year": 2015,
-            "value": 61.6405933694226
+            "value": 61.6410340167145
           },
           {
             "year": 2016,
-            "value": 61.4846212125077
+            "value": 61.4852741559182
           },
           {
             "year": 2017,
-            "value": 61.2982591216865
+            "value": 61.2990868074547
           },
           {
             "year": 2018,
-            "value": 61.1644554588884
+            "value": 61.1652953625676
           },
           {
             "year": 2019,
-            "value": 61.029381926591
+            "value": 61.0301512478103
           },
           {
             "year": 2020,
-            "value": 59.6447533933384
+            "value": 59.6450800157271
           },
           {
             "year": 2021,
-            "value": 60.3845265818053
+            "value": 60.3854594554554
           },
           {
             "year": 2022,
-            "value": 60.736673176034
+            "value": 60.737569954194
           },
           {
             "year": 2023,
-            "value": 61.1989275299866
+            "value": 61.2001747316098
           },
           {
             "year": 2024,
-            "value": 61.1328825665623
+            "value": 61.1336913857763
           },
           {
             "year": 2025,
-            "value": 60.9808041802524
+            "value": 60.9797007430603
           }
         ]
       }
     ]
   },
   {
-    "version": "3962c8202143f49be5df422ccbfcf9b4c2b0908d34174ca09919e3b614e179e3",
+    "version": "2a48a9c34e4dcf41c1e58bf276140f5458bf6b9aa048f61c00882ccc699a602c",
     "source": "https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS",
-    "source_url": "https://api.worldbank.org/v2/country/USA;CAN;MEX;DEU;GBR;JPN;WLD/indicator/SL.EMP.TOTL.SP.ZS?format=json&date=2015:2025&per_page=1000",
-    "source_updated": "2026-11-11",
-    "retrieved_at": "2026-11-19T07:42:55.389250+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA;CAN;MEX;DEU;GBR;JPN;WLD/indicator/SL.EMP.TOTL.SP.ZS?format=json&date=2015:2026&per_page=1000",
+    "source_updated": "2026-12-16",
+    "retrieved_at": "2026-12-17T05:51:18.563751+00:00",
     "indicator": "SL.EMP.TOTL.SP.ZS",
     "label": "Employment-to-population ratio",
     "license": "CC BY 4.0",
@@ -1048,47 +1048,47 @@
         "values": [
           {
             "year": 2015,
-            "value": 57.9430785689778
+            "value": 57.9436178398384
           },
           {
             "year": 2016,
-            "value": 57.8135145857493
+            "value": 57.8142867887725
           },
           {
             "year": 2017,
-            "value": 57.6830227972906
+            "value": 57.6839923037377
           },
           {
             "year": 2018,
-            "value": 57.6415566793881
+            "value": 57.6425404603306
           },
           {
             "year": 2019,
-            "value": 57.6186945546076
+            "value": 57.6195907699267
           },
           {
             "year": 2020,
-            "value": 55.715585009247
+            "value": 55.7159750437574
           },
           {
             "year": 2021,
-            "value": 56.7338124088397
+            "value": 56.7348622895421
           },
           {
             "year": 2022,
-            "value": 57.5572678784449
+            "value": 57.5582149231951
           },
           {
             "year": 2023,
-            "value": 58.2309285293986
+            "value": 58.232162441386
           },
           {
             "year": 2024,
-            "value": 58.1947453467219
+            "value": 58.1955018172571
           },
           {
             "year": 2025,
-            "value": 58.0590350423143
+            "value": 58.0577784427915
           }
         ]
       }
