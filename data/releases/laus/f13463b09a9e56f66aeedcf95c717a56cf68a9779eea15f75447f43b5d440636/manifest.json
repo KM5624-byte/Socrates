@@ -1,0 +1,14 @@
+{
+  "source_id": "laus",
+  "version": "f13463b09a9e56f66aeedcf95c717a56cf68a9779eea15f75447f43b5d440636",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LAUCN360610000000003?startyear=2022&endyear=2026",
+  "retrieved_at": "2026-12-30T16:05:11.890376+00:00",
+  "source_checksum": "bfda7125e7104405815b609dff10fc5f31fdd402cdd1d3b3d16c500fbf8d1143",
+  "silver_checksum": "fc889c1981f26859f8dced087d3474f460b83281867b19092b446a2dcbda7c6d",
+  "gold_checksum": "482225264151403291972f3ec7ca414b5942ec626c3212b5e166bbaeda327b48",
+  "transformation": "bls-monthly-v1",
+  "first_month": "2022-01",
+  "last_month": "2026-11",
+  "rows": 59,
+  "missing": 1
+}
